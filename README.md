@@ -25,7 +25,7 @@
   <img src="assets/about-banner.svg" alt="About me" width="100%" />
 </div>
 
-I'm a Computer Science and Engineering student at **Medhavi Skill University**, learning inside the **Quad AI** ecosystem in Patna, India. I like the part of development where an idea becomes something you can actually click, scroll and show someone.
+I'm a Computer Science and Engineering student at **Quad AI School of Technology**  Patna, India. I like the part of development where an idea becomes something you can actually click, scroll and show someone.
 
 I started with **web development** and kept going: HTML and CSS first, then JavaScript, and C++ alongside it for problem solving. Outside of code I spend time on **AI tools, video editing and graphic design**, which is really the same instinct in a different program: make the thing look and feel right, not just work.
 
@@ -48,7 +48,7 @@ Long term I want to build **useful digital products** and eventually start somet
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧾 Store Block</h3>
+      <h3> Store Block</h3>
       <p><em>AI-powered small-business management platform.</em></p>
       <p>Billing, sales tracking, inventory, customer feedback and AI-powered business insights for small shops.</p>
       <!-- <a href="LIVE_DEMO_LINK"><img src="assets/store-block.png" alt="Store Block" width="100%" /></a> -->
@@ -56,7 +56,7 @@ Long term I want to build **useful digital products** and eventually start somet
       <!-- <a href="REPO_OR_DEMO_LINK">View project →</a> -->
     </td>
     <td width="50%" valign="top">
-      <h3>🛩️ XPILOT</h3>
+      <h3> XPILOT</h3>
       <p><em>Browser-based drone training and qualification simulator.</em></p>
       <p>Drone practice and flight-readiness training that runs in the browser, no hardware needed.</p>
       <!-- <a href="LIVE_DEMO_LINK"><img src="assets/xpilot.png" alt="XPILOT" width="100%" /></a> -->
@@ -66,7 +66,7 @@ Long term I want to build **useful digital products** and eventually start somet
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🚀 XLimits</h3>
+      <h3> XLimits</h3>
       <p><em>Cross Your Limits.</em></p>
       <p>A skill-building platform for people who want to push past where they usually stop.</p>
       <!-- <a href="LIVE_DEMO_LINK"><img src="assets/xlimits.png" alt="XLimits" width="100%" /></a> -->
@@ -74,7 +74,7 @@ Long term I want to build **useful digital products** and eventually start somet
       <!-- <a href="REPO_OR_DEMO_LINK">View project →</a> -->
     </td>
     <td width="50%" valign="top">
-      <h3>💡 PocketWise</h3>
+      <h3> PocketWise</h3>
       <p><em>Collaborative project.</em></p>
       <p>Built with a team. Details and my contribution go here once we are ready to share them.</p>
       <!-- <a href="LIVE_DEMO_LINK"><img src="assets/pocketwise.png" alt="PocketWise" width="100%" /></a> -->
@@ -159,17 +159,6 @@ Long term I want to build **useful digital products** and eventually start somet
 
 <br />
 
-<!-- ===================== EXPERIENCE & ACTIVITIES ===================== -->
-<div align="center">
-  <img src="assets/experience-banner.svg" alt="Experience and activities" width="100%" />
-</div>
-
-- **Quad AI ecosystem** — studying and building inside the Quad AI learning environment at Medhavi Skill University.
-- **PromptWars x Quad Patna AI Hackathon** — took part, built under time pressure with a team.
-- **Hackathons and technical events** — Unstop challenges, including CodeWarriors India 2026.
-- **Collaboration and experimentation** — group projects, code reviews with classmates, and shipping small builds to learn faster.
-
-<br />
 
 <!-- ===================== GITHUB STATS ===================== -->
 <div align="center">
