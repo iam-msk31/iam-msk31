@@ -1,17 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="96" viewBox="0 0 1280 96" role="img">
-<defs>
-  <linearGradient id="redline" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0%" stop-color="#E50914"/><stop offset="100%" stop-color="#E50914" stop-opacity="0"/>
-  </linearGradient>
-  <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0%" stop-color="#262626"/><stop offset="100%" stop-color="#0D0D0D" stop-opacity="0"/>
-  </linearGradient>
-
-</defs>
-<rect width="1280" height="96" fill="#0D0D0D"/>
-<rect x="40" y="26" width="6" height="44" rx="3" fill="#E50914"/>
-<text x="64" y="58" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="4" fill="#FFFFFF">WHAT I&#8217;M WORKING ON</text>
-<text x="64" y="80" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" letter-spacing="2" fill="#7A7A7A">02 / PROJECTS</text>
-<rect x="700" y="47" width="540" height="2" fill="url(#fade)"/>
-<circle cx="1240" cy="48" r="4" fill="#E50914"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="90" viewBox="0 0 1000 90" role="img" aria-label="PROJECTS">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1c1c1c"/><stop offset="1" stop-color="#0D0D0D"/></linearGradient></defs>
+<style>
+.n{font:600 14px 'Courier New',monospace;fill:#E50914}
+.t{font:800 28px 'Segoe UI',Arial,sans-serif;fill:#fff;letter-spacing:7px}
+.s{font:400 13px 'Courier New',monospace;fill:#8a8a8a}
+</style>
+<rect width="1000" height="90" rx="10" fill="url(#g)"/>
+<rect x="28" y="22" width="6" height="0" fill="#E50914"><animate attributeName="height" values="0;46;46;0" keyTimes="0;.2;.8;1" dur="5s" repeatCount="indefinite"/></rect>
+<text x="52" y="34" class="n">// 02</text>
+<text x="52" y="64" class="t">PROJECTS</text>
+<text x="972" y="40" class="s" text-anchor="end">what i'm building</text>
+<line x1="52" y1="80" x2="972" y2="80" stroke="#2a2a2a" stroke-width="2"/>
+<line x1="52" y1="80" x2="972" y2="80" stroke="#E50914" stroke-width="2" stroke-dasharray="920" stroke-dashoffset="920"><animate attributeName="stroke-dashoffset" values="920;0;0;-920" keyTimes="0;.4;.7;1" dur="5s" repeatCount="indefinite"/></line>
+<circle r="4" cy="80" fill="#E50914"><animate attributeName="cx" values="52;972;972" keyTimes="0;.4;1" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.4;.45;1" dur="5s" repeatCount="indefinite"/></circle>
 </svg>

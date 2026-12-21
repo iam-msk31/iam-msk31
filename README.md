@@ -1,214 +1,117 @@
-<!--
-  ============================================================
-  MOHAMMAD SAMAR - GitHub Profile README
-  Theme: deep black (#0D0D0D), charcoal (#171717), signal red (#E50914)
-  Repo must be named exactly: iam-msk31   (same as your username)
-  Every custom image lives in ./assets/ next to this file.
-  ============================================================
--->
-
+<!-- ============ HERO ============ -->
 <div align="center">
-  <img src="assets/banner.svg" alt="Mohammad Samar - Developer" width="100%" />
-</div>
+  <img src="./assets/banner.svg" alt="Mohammad Samar" width="100%" />
 
-<div align="center">
-  <!-- Typing animation. External service: readme-typing-svg. Remove this block if you ever want zero external calls. -->
+  <!-- Typing animation (external service: readme-typing-svg.demolab.com) -->
   <a href="https://github.com/iam-msk31">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=E50914&center=true&vCenter=true&width=700&lines=Aspiring+Software+Developer;Web+Developer+in+Progress;Creative+Learner;Future+Entrepreneur" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=E50914&center=true&vCenter=true&width=620&height=45&lines=Aspiring+Software+Developer;Creative+Learner;Future+Entrepreneur;Web+%7C+AI+%7C+Design" alt="Typing animation" />
   </a>
+
+  <p>
+    <a href="https://github.com/iam-msk31"><img src="https://img.shields.io/badge/GitHub-iam--msk31-E50914?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0D0D" alt="GitHub" /></a>
+    <a href="https://linkedin.com/in/mohammad-samar-5249292a6"><img src="https://img.shields.io/badge/LinkedIn-Mohammad_Samar-E50914?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D0D0D" alt="LinkedIn" /></a>
+    <img src="https://komarev.com/ghpvc/?username=iam-msk31&label=PROFILE+VIEWS&color=E50914&style=for-the-badge&labelColor=0D0D0D" alt="Profile views" />
+  </p>
 </div>
 
-<br />
+<!-- ============ ABOUT ============ -->
+<img src="./assets/about-banner.svg" alt="About Me" width="100%" />
 
-<!-- ===================== ABOUT ME ===================== -->
-<div align="center">
-  <img src="assets/about-banner.svg" alt="About me" width="100%" />
-</div>
+CSE student at **Medhavi Skill University**, part of the **Quad AI** ecosystem. I build for the web, explore AI tools, and work on content creation, video editing and graphic design. The goal: ship useful digital products and launch my own startup one day. Always open to learn, experiment and collaborate.
 
-I'm a Computer Science and Engineering student at **Quad AI School of Technology**  Patna, India. I like the part of development where an idea becomes something you can actually click, scroll and show someone.
-
-I started with **web development** and kept going: HTML and CSS first, then JavaScript, and C++ alongside it for problem solving. Outside of code I spend time on **AI tools, video editing and graphic design**, which is really the same instinct in a different program: make the thing look and feel right, not just work.
-
-Long term I want to build **useful digital products** and eventually start something of my own. Until then my approach is simple: learn in public, ship small things, ask better questions, and collaborate with people who care about the details.
-
-<br />
-
-<!-- ===================== PROJECTS ===================== -->
-<div align="center">
-  <img src="assets/projects-banner.svg" alt="What I'm working on" width="100%" />
-</div>
+<!-- ============ PROJECTS ============ -->
+<img src="./assets/projects-banner.svg" alt="Projects" width="100%" />
 
 <!--
-  HOW TO USE THESE CARDS
-  1. Put a real screenshot in ./assets/ (e.g. assets/store-block.png) and uncomment the image line.
-  2. Put the real repo or live link in the href and delete the "coming soon" text.
-  Never add a link or screenshot you do not actually have.
+  To add a screenshot: put the image in /assets and add
+  <img src="./assets/yourshot.png" width="100%"> inside the cell.
+  To add a link: wrap the project name in <a href="YOUR_REPO_URL">.
 -->
-
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3> Store Block</h3>
-      <p><em>AI-powered small-business management platform.</em></p>
-      <p>Billing, sales tracking, inventory, customer feedback and AI-powered business insights for small shops.</p>
-      <!-- <a href="LIVE_DEMO_LINK"><img src="assets/store-block.png" alt="Store Block" width="100%" /></a> -->
-      <p><code>Status: in development</code></p>
-      <!-- <a href="REPO_OR_DEMO_LINK">View project →</a> -->
+      <h3>🔴 Store Block</h3>
+      AI-powered small-business management platform.<br/>
+      <sub>Billing · Sales · Inventory · Feedback · AI insights</sub>
     </td>
     <td width="50%" valign="top">
-      <h3> XPILOT</h3>
-      <p><em>Browser-based drone training and qualification simulator.</em></p>
-      <p>Drone practice and flight-readiness training that runs in the browser, no hardware needed.</p>
-      <!-- <a href="LIVE_DEMO_LINK"><img src="assets/xpilot.png" alt="XPILOT" width="100%" /></a> -->
-      <p><code>Status: in development</code></p>
-      <!-- <a href="REPO_OR_DEMO_LINK">View project →</a> -->
+      <h3>🔴 XPILOT</h3>
+      Browser-based drone training and qualification simulator.<br/>
+      <sub>Drone practice · Flight-readiness training</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3> XLimits</h3>
-      <p><em>Cross Your Limits.</em></p>
-      <p>A skill-building platform for people who want to push past where they usually stop.</p>
-      <!-- <a href="LIVE_DEMO_LINK"><img src="assets/xlimits.png" alt="XLimits" width="100%" /></a> -->
-      <p><code>Status: in development</code></p>
-      <!-- <a href="REPO_OR_DEMO_LINK">View project →</a> -->
+      <h3>🔴 XLimits</h3>
+      Skill-building platform.<br/>
+      <sub><i>Cross Your Limits.</i></sub>
     </td>
     <td width="50%" valign="top">
-      <h3> PocketWise</h3>
-      <p><em>Collaborative project.</em></p>
-      <p>Built with a team. Details and my contribution go here once we are ready to share them.</p>
-      <!-- <a href="LIVE_DEMO_LINK"><img src="assets/pocketwise.png" alt="PocketWise" width="100%" /></a> -->
-      <p><code>Status: team project</code></p>
-      <!-- <a href="REPO_OR_DEMO_LINK">View project →</a> -->
+      <h3>🔴 PocketWise</h3>
+      Collaborative project.<br/>
+      <sub>Details coming soon</sub>
     </td>
   </tr>
 </table>
 
-<br />
-
-<!-- ===================== TECH STACK ===================== -->
-<div align="center">
-  <img src="assets/tech-stack-banner.svg" alt="Tech stack" width="100%" />
-</div>
+<!-- ============ TECH STACK ============ -->
+<img src="./assets/tech-stack-banner.svg" alt="Tech Stack" width="100%" />
 
 <div align="center">
 
-<p><strong>Languages</strong></p>
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E50914?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-E50914?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-E50914?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/C%2B%2B-E50914?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-</p>
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=html,css,js,cpp&theme=dark" alt="Languages" />
 
-<p><strong>Frontend</strong></p>
-<p>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-E50914?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-</p>
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=tailwind&theme=dark" alt="Frontend" />
 
-<p><strong>Tools</strong></p>
-<p>
-  <img src="https://img.shields.io/badge/Git-E50914?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-E50914?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS_Code-E50914?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-</p>
-
-<p><strong>Icons</strong></p>
-<p>
-  <!-- Icon row from skillicons.dev (external service). Drop it if you prefer badges only. -->
-  <img src="https://skillicons.dev/icons?i=html,css,js,cpp,tailwind,git,github,vscode&theme=dark" alt="Skill icons" />
-</p>
+**Tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Tools" />
 
 </div>
 
-<br />
-
-<!-- ===================== CURRENTLY LEARNING ===================== -->
-<div align="center">
-  <img src="assets/learning-banner.svg" alt="Currently learning" width="100%" />
-</div>
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h4>Code</h4>
-      <ul>
-        <li>JavaScript, properly this time</li>
-        <li>Frontend development</li>
-        <li>Data structures and algorithms</li>
-      </ul>
-    </td>
-    <td width="33%" valign="top">
-      <h4>AI</h4>
-      <ul>
-        <li>AI tools in a real workflow</li>
-        <li>Prompting that survives contact with a project</li>
-        <li>Where AI actually saves time</li>
-      </ul>
-    </td>
-    <td width="33%" valign="top">
-      <h4>Design</h4>
-      <ul>
-        <li>UI/UX and graphic design</li>
-        <li>Video editing and content creation</li>
-        <li>Making things look intentional</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-<br />
-
-
-<!-- ===================== GITHUB STATS ===================== -->
-<div align="center">
-  <img src="assets/github-banner.svg" alt="GitHub statistics" width="100%" />
-</div>
+<!-- ============ LEARNING ============ -->
+<img src="./assets/learning-banner.svg" alt="Currently Learning" width="100%" />
 
 <div align="center">
-
-<!-- Live cards from public services: github-readme-stats, streak-stats and github-readme-activity-graph.
-     All read straight from your public GitHub account, so nothing needs updating by hand. -->
-
-<img src="https://github-readme-stats.vercel.app/api?username=iam-msk31&show_icons=true&rank_icon=github&hide_border=true&bg_color=0D0D0D&title_color=E50914&icon_color=E50914&text_color=FFFFFF" alt="GitHub stats" height="170" />
-<img src="https://streak-stats.demolab.com?user=iam-msk31&hide_border=true&background=0D0D0D&stroke=171717&ring=E50914&fire=E50914&currStreakNum=FFFFFF&currStreakLabel=E50914&sideNums=FFFFFF&sideLabels=FFFFFF&dates=7A7A7A" alt="Streak" height="170" />
-
-<br /><br />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iam-msk31&layout=compact&langs_count=8&hide_border=true&bg_color=0D0D0D&title_color=E50914&text_color=FFFFFF" alt="Top languages" height="170" />
-
-<br /><br />
-
-<!-- Contribution heatmap card (github-profile-summary-cards). Swap the theme to suit: github_dark works best with this palette. -->
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=iam-msk31&theme=github_dark" alt="Contribution activity" width="100%" />
-
+  <img src="https://img.shields.io/badge/JavaScript-E50914?style=for-the-badge&logo=javascript&logoColor=white&labelColor=0D0D0D" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Frontend_Development-E50914?style=for-the-badge&logo=html5&logoColor=white&labelColor=0D0D0D" alt="Frontend Development" />
+  <img src="https://img.shields.io/badge/DSA-E50914?style=for-the-badge&logo=cplusplus&logoColor=white&labelColor=0D0D0D" alt="Data Structures and Algorithms" />
+  <img src="https://img.shields.io/badge/AI_Tools-E50914?style=for-the-badge&logoColor=white&labelColor=0D0D0D" alt="AI Tools" />
+  <img src="https://img.shields.io/badge/UI%2FUX_%26_Graphic_Design-E50914?style=for-the-badge&logo=figma&logoColor=white&labelColor=0D0D0D" alt="UI/UX and Graphic Design" />
+  <img src="https://img.shields.io/badge/Video_Editing_%26_Content-E50914?style=for-the-badge&logoColor=white&labelColor=0D0D0D" alt="Video Editing and Content Creation" />
 </div>
 
-<br />
+<!-- ============ EXPERIENCE ============ -->
+<img src="./assets/experience-banner.svg" alt="Experience and Activities" width="100%" />
 
-<!-- ===================== CONNECT ===================== -->
+| | |
+|---|---|
+| 🔴 **Quad AI** | Learning ecosystem |
+| 🔴 **PromptWars x Quad Patna AI Hackathon** | Participant |
+| 🔴 **Hackathons & tech events** | Collaboration, experimentation, hands-on building |
+
+<!-- ============ GITHUB STATS ============ -->
+<img src="./assets/github-banner.svg" alt="GitHub Stats" width="100%" />
+
+<!-- External services: github-readme-stats (vercel), streak-stats (demolab), github-readme-activity-graph (vercel).
+     If a card shows an error, it is the free service being rate-limited; refresh later. -->
 <div align="center">
-  <img src="assets/connect-banner.svg" alt="Connect with me" width="100%" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=iam-msk31&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=E50914&icon_color=E50914&text_color=FFFFFF&ring_color=E50914" alt="GitHub stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iam-msk31&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=E50914&text_color=FFFFFF" alt="Top languages" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=iam-msk31&hide_border=true&background=0D0D0D&ring=E50914&fire=E50914&currStreakLabel=E50914&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=CCCCCC&dates=888888" alt="Contribution streak" />
+  <br/>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=iam-msk31&bg_color=0D0D0D&color=E50914&line=E50914&point=FFFFFF&area=true&area_color=E50914&hide_border=true" alt="Contribution graph" />
 </div>
+
+<!-- ============ CONNECT ============ -->
+<img src="./assets/connect-banner.svg" alt="Connect" width="100%" />
 
 <div align="center">
-
-<a href="https://github.com/iam-msk31">
-  <img src="https://img.shields.io/badge/GitHub-iam--msk31-0D0D0D?style=for-the-badge&logo=github&logoColor=E50914&labelColor=0D0D0D" alt="GitHub" />
-</a>
-<a href="https://linkedin.com/in/mohammad-samar-5249292a6">
-  <img src="https://img.shields.io/badge/LinkedIn-Mohammad_Samar-E50914?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-
-<br /><br />
-
-<em>Open to collaborating on web projects, hackathon teams and anything where design and code meet.</em>
-
+  <a href="https://github.com/iam-msk31"><img src="https://img.shields.io/badge/GitHub-iam--msk31-E50914?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0D0D" alt="GitHub" /></a>
+  <a href="https://linkedin.com/in/mohammad-samar-5249292a6"><img src="https://img.shields.io/badge/LinkedIn-Mohammad_Samar-E50914?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D0D0D" alt="LinkedIn" /></a>
 </div>
 
-<br />
-
-<!-- ===================== FOOTER ===================== -->
-<div align="center">
-  <img src="assets/footer.svg" alt="Keep learning. Keep building. Keep growing." width="100%" />
-</div>
+<!-- ============ FOOTER ============ -->
+<img src="./assets/footer.svg" alt="Keep Learning. Keep Building. Keep Growing." width="100%" />
