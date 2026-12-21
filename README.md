@@ -117,7 +117,7 @@ Long term I want to build **useful digital products** and eventually start somet
 <p><strong>Icons</strong></p>
 <p>
   <!-- Icon row from skillicons.dev (external service). Drop it if you prefer badges only. -->
-  <img src="https://skillicons.dev/icons?i=html,css,js,cpp,tailwind,git,github,vscode&theme=dark" alt="Skill icons" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,cpp,tailwind,git,github,vscode&theme=dark" alt="Skill icons" />
 </p>
 
 </div>
