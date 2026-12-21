@@ -97,6 +97,7 @@ Long term I want to build **useful digital products** and eventually start somet
 <p>
   <img src="https://img.shields.io/badge/JavaScript-E50914?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
   <img src="https://img.shields.io/badge/C%2B%2B-E50914?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/PYTHON-E50914?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
 </p>
 
 <p><strong>Frontend</strong></p>
