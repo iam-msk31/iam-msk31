@@ -1,9 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170">
-<defs><linearGradient id="g"><stop stop-color="#e50914"/><stop offset="1" stop-color="#65000b"/></linearGradient></defs>
-<rect width="1200" height="170" rx="18" fill="#0b0b0b" stroke="#3a1015"/>
-<path d="M0 140 Q300 20 600 120 T1200 55" fill="none" stroke="url(#g)" stroke-width="3">
- <animate attributeName="d" values="M0 140 Q300 20 600 120 T1200 55;M0 80 Q300 150 600 50 T1200 130;M0 140 Q300 20 600 120 T1200 55" dur="8s" repeatCount="indefinite"/>
-</path>
-<text x="600" y="78" text-anchor="middle" fill="#f5f5f5" font-family="Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="3">KEEP LEARNING. KEEP BUILDING.</text>
-<text x="600" y="112" text-anchor="middle" fill="#e50914" font-family="Arial,sans-serif" font-size="15" letter-spacing="5">KEEP GROWING.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="180" viewBox="0 0 1280 180" role="img">
+<defs>
+  <linearGradient id="footGlow" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#0D0D0D"/><stop offset="100%" stop-color="#1A0406"/>
+  </linearGradient>
+</defs>
+<rect width="1280" height="180" fill="url(#footGlow)"/>
+<rect x="0" y="176" width="1280" height="4" fill="#E50914"/>
+<rect x="490" y="60" width="300" height="2" fill="#E50914" opacity="0.5"/>
+<text x="640" y="112" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="2" fill="#FFFFFF">Keep Learning. Keep Building. Keep Growing.</text>
+<text x="640" y="146" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" letter-spacing="3" fill="#7A7A7A">MOHAMMAD SAMAR  &#183;  IAM-MSK31</text>
 </svg>
