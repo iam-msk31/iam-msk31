@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="180" viewBox="0 0 1280 180" role="img">
+<defs>
+  <linearGradient id="footGlow" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#0D0D0D"/><stop offset="100%" stop-color="#1A0406"/>
+  </linearGradient>
+</defs>
+<rect width="1280" height="180" fill="url(#footGlow)"/>
+<rect x="0" y="176" width="1280" height="4" fill="#E50914"/>
+<rect x="490" y="60" width="300" height="2" fill="#E50914" opacity="0.5"/>
+<text x="640" y="112" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="2" fill="#FFFFFF">Keep Learning. Keep Building. Keep Growing.</text>
+<text x="640" y="146" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" letter-spacing="3" fill="#7A7A7A">MOHAMMAD SAMAR  &#183;  IAM-MSK31</text>
+</svg>
