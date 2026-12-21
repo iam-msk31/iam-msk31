@@ -1,14 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200" role="img" aria-label="Keep Learning. Keep Building. Keep Growing.">
-<defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E50914" stop-opacity=".55"/><stop offset="1" stop-color="#E50914" stop-opacity="0"/></linearGradient></defs>
-<style>
-.t{font:800 26px 'Segoe UI',Arial,sans-serif;fill:#fff;letter-spacing:5px}
-.s{font:400 13px 'Courier New',monospace;fill:#8a8a8a;letter-spacing:3px}
-.r{fill:#E50914}
-</style>
-<rect width="1000" height="200" rx="14" fill="#0D0D0D"/>
-<path d="M0 150 Q125 120 250 150 T500 150 T750 150 T1000 150 V200 H0Z" fill="url(#w)"><animate attributeName="d" dur="6s" repeatCount="indefinite" values="M0 150 Q125 120 250 150 T500 150 T750 150 T1000 150 V200 H0Z;M0 150 Q125 180 250 150 T500 150 T750 150 T1000 150 V200 H0Z;M0 150 Q125 120 250 150 T500 150 T750 150 T1000 150 V200 H0Z"/></path>
-<path d="M0 165 Q125 140 250 165 T500 165 T750 165 T1000 165 V200 H0Z" fill="#E50914" fill-opacity=".25"><animate attributeName="d" dur="4s" repeatCount="indefinite" values="M0 165 Q125 190 250 165 T500 165 T750 165 T1000 165 V200 H0Z;M0 165 Q125 140 250 165 T500 165 T750 165 T1000 165 V200 H0Z;M0 165 Q125 190 250 165 T500 165 T750 165 T1000 165 V200 H0Z"/></path>
-<text x="500" y="78" class="t" text-anchor="middle">KEEP LEARNING. KEEP BUILDING. KEEP GROWING.</text>
-<text x="500" y="108" class="s" text-anchor="middle">MOHAMMAD SAMAR  //  iam-msk31</text>
-<rect class="r" x="470" y="124" width="60" height="3"><animate attributeName="width" values="0;200;0" dur="4s" repeatCount="indefinite"/><animate attributeName="x" values="500;400;500" dur="4s" repeatCount="indefinite"/></rect>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170">
+<defs><linearGradient id="g"><stop stop-color="#e50914"/><stop offset="1" stop-color="#65000b"/></linearGradient></defs>
+<rect width="1200" height="170" rx="18" fill="#0b0b0b" stroke="#3a1015"/>
+<path d="M0 140 Q300 20 600 120 T1200 55" fill="none" stroke="url(#g)" stroke-width="3">
+ <animate attributeName="d" values="M0 140 Q300 20 600 120 T1200 55;M0 80 Q300 150 600 50 T1200 130;M0 140 Q300 20 600 120 T1200 55" dur="8s" repeatCount="indefinite"/>
+</path>
+<text x="600" y="78" text-anchor="middle" fill="#f5f5f5" font-family="Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="3">KEEP LEARNING. KEEP BUILDING.</text>
+<text x="600" y="112" text-anchor="middle" fill="#e50914" font-family="Arial,sans-serif" font-size="15" letter-spacing="5">KEEP GROWING.</text>
 </svg>

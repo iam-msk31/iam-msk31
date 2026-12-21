@@ -1,117 +1,95 @@
-<!-- ============ HERO ============ -->
 <div align="center">
-  <img src="./assets/banner.svg" alt="Mohammad Samar" width="100%" />
-
-  <!-- Typing animation (external service: readme-typing-svg.demolab.com) -->
-  <a href="https://github.com/iam-msk31">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=E50914&center=true&vCenter=true&width=620&height=45&lines=Aspiring+Software+Developer;Creative+Learner;Future+Entrepreneur;Web+%7C+AI+%7C+Design" alt="Typing animation" />
-  </a>
-
-  <p>
-    <a href="https://github.com/iam-msk31"><img src="https://img.shields.io/badge/GitHub-iam--msk31-E50914?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0D0D" alt="GitHub" /></a>
-    <a href="https://linkedin.com/in/mohammad-samar-5249292a6"><img src="https://img.shields.io/badge/LinkedIn-Mohammad_Samar-E50914?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D0D0D" alt="LinkedIn" /></a>
-    <img src="https://komarev.com/ghpvc/?username=iam-msk31&label=PROFILE+VIEWS&color=E50914&style=for-the-badge&labelColor=0D0D0D" alt="Profile views" />
-  </p>
+  <img src="assets/banner.svg" alt="Mohammad Samar — developer banner" width="100%">
+  <br>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=E50914&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Frontend+Developer+in+Progress;Creative+Problem+Solver;Building+Ideas+Into+Digital+Experiences" alt="Typing roles">
 </div>
 
-<!-- ============ ABOUT ============ -->
-<img src="./assets/about-banner.svg" alt="About Me" width="100%" />
+<p align="center">
+  <a href="https://github.com/iam-msk31"><img src="https://img.shields.io/badge/GitHub-iam--msk31-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://linkedin.com/in/mohammad-samar-5249292a6"><img src="https://img.shields.io/badge/LinkedIn-Connect-E50914?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <img src="https://komarev.com/ghpvc/?username=iam-msk31&style=for-the-badge&color=E50914" alt="Profile views">
+</p>
 
-CSE student at **Medhavi Skill University**, part of the **Quad AI** ecosystem. I build for the web, explore AI tools, and work on content creation, video editing and graphic design. The goal: ship useful digital products and launch my own startup one day. Always open to learn, experiment and collaborate.
+---
 
-<!-- ============ PROJECTS ============ -->
-<img src="./assets/projects-banner.svg" alt="Projects" width="100%" />
+## `01` — About Me
 
-<!--
-  To add a screenshot: put the image in /assets and add
-  <img src="./assets/yourshot.png" width="100%"> inside the cell.
-  To add a link: wrap the project name in <a href="YOUR_REPO_URL">.
--->
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔴 Store Block</h3>
-      AI-powered small-business management platform.<br/>
-      <sub>Billing · Sales · Inventory · Feedback · AI insights</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔴 XPILOT</h3>
-      Browser-based drone training and qualification simulator.<br/>
-      <sub>Drone practice · Flight-readiness training</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔴 XLimits</h3>
-      Skill-building platform.<br/>
-      <sub><i>Cross Your Limits.</i></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔴 PocketWise</h3>
-      Collaborative project.<br/>
-      <sub>Details coming soon</sub>
-    </td>
-  </tr>
-</table>
+I'm **Mohammad Samar**, a Computer Science and Engineering student at **Medhavi Skill University** in the Quad AI learning ecosystem.
 
-<!-- ============ TECH STACK ============ -->
-<img src="./assets/tech-stack-banner.svg" alt="Tech Stack" width="100%" />
+- Building my foundations in web development and programming.
+- Exploring AI tools, creative design, video editing, and content creation.
+- Interested in turning practical problems into useful digital products.
+- Learning by building, experimenting, and collaborating.
 
-<div align="center">
+<img src="assets/section-divider.svg" width="100%" alt="Animated red divider">
 
-**Languages**<br/>
-<img src="https://skillicons.dev/icons?i=html,css,js,cpp&theme=dark" alt="Languages" />
+## `02` — Selected Work
 
-**Frontend**<br/>
-<img src="https://skillicons.dev/icons?i=tailwind&theme=dark" alt="Frontend" />
-
-**Tools**<br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Tools" />
-
-</div>
-
-<!-- ============ LEARNING ============ -->
-<img src="./assets/learning-banner.svg" alt="Currently Learning" width="100%" />
-
-<div align="center">
-  <img src="https://img.shields.io/badge/JavaScript-E50914?style=for-the-badge&logo=javascript&logoColor=white&labelColor=0D0D0D" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Frontend_Development-E50914?style=for-the-badge&logo=html5&logoColor=white&labelColor=0D0D0D" alt="Frontend Development" />
-  <img src="https://img.shields.io/badge/DSA-E50914?style=for-the-badge&logo=cplusplus&logoColor=white&labelColor=0D0D0D" alt="Data Structures and Algorithms" />
-  <img src="https://img.shields.io/badge/AI_Tools-E50914?style=for-the-badge&logoColor=white&labelColor=0D0D0D" alt="AI Tools" />
-  <img src="https://img.shields.io/badge/UI%2FUX_%26_Graphic_Design-E50914?style=for-the-badge&logo=figma&logoColor=white&labelColor=0D0D0D" alt="UI/UX and Graphic Design" />
-  <img src="https://img.shields.io/badge/Video_Editing_%26_Content-E50914?style=for-the-badge&logoColor=white&labelColor=0D0D0D" alt="Video Editing and Content Creation" />
-</div>
-
-<!-- ============ EXPERIENCE ============ -->
-<img src="./assets/experience-banner.svg" alt="Experience and Activities" width="100%" />
-
-| | |
+| Project | What it is |
 |---|---|
-| 🔴 **Quad AI** | Learning ecosystem |
-| 🔴 **PromptWars x Quad Patna AI Hackathon** | Participant |
-| 🔴 **Hackathons & tech events** | Collaboration, experimentation, hands-on building |
+| **Store Block** | An AI-powered small-business management concept focused on billing, sales, inventory, customer feedback, and business insights. |
+| **XPILOT** | A browser-based drone practice and flight-readiness simulator. |
+| **XLimits** | A skill-building platform with the idea: “Cross Your Limits.” |
+| **PocketWise** | A collaborative project. |
 
-<!-- ============ GITHUB STATS ============ -->
-<img src="./assets/github-banner.svg" alt="GitHub Stats" width="100%" />
+> Project status and details may evolve as I continue building. Add links to the project repositories when they are public.
 
-<!-- External services: github-readme-stats (vercel), streak-stats (demolab), github-readme-activity-graph (vercel).
-     If a card shows an error, it is the free service being rate-limited; refresh later. -->
+<img src="assets/section-divider.svg" width="100%" alt="Animated red divider">
+
+## `03` — Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,cpp,tailwind,git,github,vscode&theme=dark" alt="HTML, CSS, JavaScript, C++, Tailwind CSS, Git, GitHub and VS Code">
+</p>
+
+<img src="assets/section-divider.svg" width="100%" alt="Animated red divider">
+
+## `04` — Currently Learning
+
+- JavaScript and frontend development
+- Data Structures and Algorithms
+- Building and improving real-world projects
+- AI-assisted workflows and creative tools
+- UI design, graphics, and video editing
+
+<img src="assets/section-divider.svg" width="100%" alt="Animated red divider">
+
+## `05` — Community & Activities
+
+- Learning and building in the Quad AI ecosystem.
+- Participated in PromptWars x Quad Patna AI Hackathon.
+- Interested in hackathons, collaboration, and practical problem-solving.
+
+<img src="assets/section-divider.svg" width="100%" alt="Animated red divider">
+
+## `06` — GitHub Activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=iam-msk31&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=E50914&icon_color=E50914&text_color=E5E5E5&rank_icon=github" alt="GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iam-msk31&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=E50914&text_color=E5E5E5" alt="Top languages">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=iam-msk31&hide_border=true&background=0D0D0D&ring=E50914&fire=E50914&currStreakLabel=E50914&sideLabels=E5E5E5&dates=999999&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak">
+</p>
+
+### Contribution Snake
+
+After enabling the GitHub Actions workflow included in this starter, the snake animation will appear here:
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iam-msk31/iam-msk31/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%">
+</p>
+
+<img src="assets/section-divider.svg" width="100%" alt="Animated red divider">
+
+## `07` — Let's Connect
+
+<p align="center">
+  <a href="https://github.com/iam-msk31"><img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://linkedin.com/in/mohammad-samar-5249292a6"><img src="https://img.shields.io/badge/LinkedIn-E50914?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
+
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=iam-msk31&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=E50914&icon_color=E50914&text_color=FFFFFF&ring_color=E50914" alt="GitHub stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iam-msk31&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=E50914&text_color=FFFFFF" alt="Top languages" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=iam-msk31&hide_border=true&background=0D0D0D&ring=E50914&fire=E50914&currStreakLabel=E50914&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=CCCCCC&dates=888888" alt="Contribution streak" />
-  <br/>
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=iam-msk31&bg_color=0D0D0D&color=E50914&line=E50914&point=FFFFFF&area=true&area_color=E50914&hide_border=true" alt="Contribution graph" />
+  <img src="assets/footer.svg" width="100%" alt="Keep learning. Keep building. Keep growing.">
 </div>
-
-<!-- ============ CONNECT ============ -->
-<img src="./assets/connect-banner.svg" alt="Connect" width="100%" />
-
-<div align="center">
-  <a href="https://github.com/iam-msk31"><img src="https://img.shields.io/badge/GitHub-iam--msk31-E50914?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0D0D" alt="GitHub" /></a>
-  <a href="https://linkedin.com/in/mohammad-samar-5249292a6"><img src="https://img.shields.io/badge/LinkedIn-Mohammad_Samar-E50914?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D0D0D" alt="LinkedIn" /></a>
-</div>
-
-<!-- ============ FOOTER ============ -->
-<img src="./assets/footer.svg" alt="Keep Learning. Keep Building. Keep Growing." width="100%" />
