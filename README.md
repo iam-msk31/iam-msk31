@@ -190,11 +190,6 @@ Long term I want to build **useful digital products** and eventually start somet
 
 <br /><br />
 
-<!-- Contribution heatmap card (github-profile-summary-cards). Swap the theme to suit: github_dark works best with this palette. -->
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=iam-msk31&theme=github_dark" alt="Contribution activity" width="100%" />
-
-<br /><br />
-
 <!-- Animated Contribution Activity Graph -->
 <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=iam-msk31&bg_color=0D0D0D&color=FFFFFF&line=E50914&point=FFFFFF&area=true&area_color=E50914&hide_border=true" alt="GitHub Activity Graph" width="100%" />
 
