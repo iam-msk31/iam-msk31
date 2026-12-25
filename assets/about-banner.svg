@@ -8,6 +8,19 @@
   </linearGradient>
 
 </defs>
+<style>
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.35; }
+  }
+  @keyframes glow {
+    0%, 100% { r: 4; opacity: 1; }
+    50% { r: 6; opacity: 0.55; }
+  }
+  rect[fill="#E50914"] { animation: pulse 2.6s ease-in-out infinite; }
+  circle[fill="#E50914"] { animation: glow 2.6s ease-in-out infinite; }
+</style>
+
 <rect width="1280" height="96" fill="#0D0D0D"/>
 <rect x="40" y="26" width="6" height="44" rx="3" fill="#E50914"/>
 <text x="64" y="58" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="4" fill="#FFFFFF">ABOUT ME</text>

@@ -25,7 +25,7 @@
   <img src="assets/about-banner.svg" alt="About me" width="100%" />
 </div>
 
-I'm a Computer Science and Engineering student at **Quad AI School of Technolgy** Patna, India. I like the part of development where an idea becomes something you can actually click, scroll and show someone.
+I'm a Computer Science and Engineering student at **Medhavi Skill University**, learning inside the **Quad AI** ecosystem in Patna, India. I like the part of development where an idea becomes something you can actually click, scroll and show someone.
 
 I started with **web development** and kept going: HTML and CSS first, then JavaScript, and C++ alongside it for problem solving. Outside of code I spend time on **AI tools, video editing and graphic design**, which is really the same instinct in a different program: make the thing look and feel right, not just work.
 
@@ -48,7 +48,7 @@ Long term I want to build **useful digital products** and eventually start somet
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3> Store Block</h3>
+      <h3>🧾 Store Block</h3>
       <p><em>AI-powered small-business management platform.</em></p>
       <p>Billing, sales tracking, inventory, customer feedback and AI-powered business insights for small shops.</p>
       <!-- <a href="LIVE_DEMO_LINK"><img src="assets/store-block.png" alt="Store Block" width="100%" /></a> -->
@@ -56,7 +56,7 @@ Long term I want to build **useful digital products** and eventually start somet
       <!-- <a href="REPO_OR_DEMO_LINK">View project →</a> -->
     </td>
     <td width="50%" valign="top">
-      <h3> XPILOT</h3>
+      <h3>🛩️ XPILOT</h3>
       <p><em>Browser-based drone training and qualification simulator.</em></p>
       <p>Drone practice and flight-readiness training that runs in the browser, no hardware needed.</p>
       <!-- <a href="LIVE_DEMO_LINK"><img src="assets/xpilot.png" alt="XPILOT" width="100%" /></a> -->
@@ -66,7 +66,7 @@ Long term I want to build **useful digital products** and eventually start somet
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3> XLimits</h3>
+      <h3>🚀 XLimits</h3>
       <p><em>Cross Your Limits.</em></p>
       <p>A skill-building platform for people who want to push past where they usually stop.</p>
       <!-- <a href="LIVE_DEMO_LINK"><img src="assets/xlimits.png" alt="XLimits" width="100%" /></a> -->
@@ -74,7 +74,7 @@ Long term I want to build **useful digital products** and eventually start somet
       <!-- <a href="REPO_OR_DEMO_LINK">View project →</a> -->
     </td>
     <td width="50%" valign="top">
-      <h3> PocketWise</h3>
+      <h3>💡 PocketWise</h3>
       <p><em>Collaborative project.</em></p>
       <p>Built with a team. Details and my contribution go here once we are ready to share them.</p>
       <!-- <a href="LIVE_DEMO_LINK"><img src="assets/pocketwise.png" alt="PocketWise" width="100%" /></a> -->
@@ -95,16 +95,14 @@ Long term I want to build **useful digital products** and eventually start somet
 
 <p><strong>Languages</strong></p>
 <p>
+  <img src="https://img.shields.io/badge/HTML5-E50914?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-E50914?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/JavaScript-E50914?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
   <img src="https://img.shields.io/badge/C%2B%2B-E50914?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/PYTHON-E50914?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
 </p>
 
 <p><strong>Frontend</strong></p>
 <p>
-  
-  <img src="https://img.shields.io/badge/HTML5-E50914?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-E50914?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-E50914?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
 </p>
 
@@ -118,7 +116,7 @@ Long term I want to build **useful digital products** and eventually start somet
 <p><strong>Icons</strong></p>
 <p>
   <!-- Icon row from skillicons.dev (external service). Drop it if you prefer badges only. -->
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,cpp,tailwind,git,github,vscode&theme=dark" alt="Skill icons" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,cpp,tailwind,git,github,vscode&theme=dark" alt="Skill icons" />
 </p>
 
 </div>
@@ -153,6 +151,7 @@ Long term I want to build **useful digital products** and eventually start somet
       <ul>
         <li>UI/UX and graphic design</li>
         <li>Video editing and content creation</li>
+        <li>Making things look intentional</li>
       </ul>
     </td>
   </tr>
@@ -160,6 +159,17 @@ Long term I want to build **useful digital products** and eventually start somet
 
 <br />
 
+<!-- ===================== EXPERIENCE & ACTIVITIES ===================== -->
+<div align="center">
+  <img src="assets/experience-banner.svg" alt="Experience and activities" width="100%" />
+</div>
+
+- **Quad AI ecosystem** — studying and building inside the Quad AI learning environment at Medhavi Skill University.
+- **PromptWars x Quad Patna AI Hackathon** — took part, built under time pressure with a team.
+- **Hackathons and technical events** — Unstop challenges, including CodeWarriors India 2026.
+- **Collaboration and experimentation** — group projects, code reviews with classmates, and shipping small builds to learn faster.
+
+<br />
 
 <!-- ===================== GITHUB STATS ===================== -->
 <div align="center">
@@ -183,7 +193,26 @@ Long term I want to build **useful digital products** and eventually start somet
 <!-- Contribution heatmap card (github-profile-summary-cards). Swap the theme to suit: github_dark works best with this palette. -->
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=iam-msk31&theme=github_dark" alt="Contribution activity" width="100%" />
 
+<br /><br />
+
+<!-- Animated Contribution Activity Graph -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=iam-msk31&bg_color=0D0D0D&color=FFFFFF&line=E50914&point=FFFFFF&area=true&area_color=E50914&hide_border=true" alt="GitHub Activity Graph" width="100%" />
+
+<br /><br />
+
+<!-- Animated Contribution Snake (auto-generated by .github/workflows/snake.yml) -->
+<img src="https://raw.githubusercontent.com/iam-msk31/iam-msk31/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" width="100%" />
+
 </div>
+
+<br />
+
+<!-- ===================== LATEST REPOSITORIES (AUTO-UPDATED) ===================== -->
+<h3>📦 Latest Repositories</h3>
+
+<!-- AUTO-UPDATE:REPOS:START -->
+_Run the **Update Profile README** GitHub Action to populate your latest public repositories automatically._
+<!-- AUTO-UPDATE:REPOS:END -->
 
 <br />
 
